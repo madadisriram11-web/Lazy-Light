@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 1 | 20.5h | 5 |
+| Week 5 | Tier 1 | 17.5h | 5 |
 
 ## Contents
 
@@ -136,9 +136,11 @@ Then I routed everything together. I was debating for a while whether I should m
 
 ### 2026-11-08: Day 4: Learning my libraries
 
-**3.5h**
+**0.5h**
 
 Day 4: Learning my libraries
+
+Dsiclaimer: Please do not grant these hours. I kept the lowest amount, because i could not delet the journal entry. I know that learning the material does not count as time spent on the project. I did spend 3 hours on this, but i am claiming less because these will not count towards coins.
 
 Not much to say about today, just that I needed to learn the libraries for the IR sensor module and the Servo
 
