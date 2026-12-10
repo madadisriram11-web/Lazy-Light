@@ -3,8 +3,7 @@ When you get in bed and finish reading your book and get nice and cozy, what is 
 
 <img width="1240" height="766" alt="image" src="https://github.com/user-attachments/assets/cd9b0520-affd-44bb-abf8-24534c86c46b" />
 
-<img width="1872" height="937" alt="image" src="https://github.com/user-attachments/assets/c18b6b94-a0ce-4d38-bd26-9937910481d4" />
-
+<img width="585" height="525" alt="image" src="https://github.com/user-attachments/assets/ace71150-cfed-46a4-ab7b-d7c41628b2d3" />
 
 
 Part:
